@@ -117,14 +117,14 @@ It handles:
 - Percentage calculations
 - Error handling
 
-
+---
 **File Description:**
 
 - `index.html` – Contains the structure and layout of the calculator.
 - `style.css` – Contains the styling, colors, layout, and responsive design.
 - `script.js` – Contains the calculator logic and interactive functionality.
 - `README.md` – Contains project information, features, and instructions.
-
+---
 ⚙️ Working Principle
 
 The calculator works through the interaction of HTML, CSS, and JavaScript.
@@ -153,6 +153,7 @@ The calculated result is displayed on the calculator screen.
 
 The user can clear the screen, delete digits, or continue with another calculation.
 
+---
 ✔️How to Run the Project
 
 Follow these steps to run the Smart Calculator on your computer.
@@ -164,7 +165,7 @@ Follow these steps to run the Smart Calculator on your computer.
 5. Right-click and select **Open with Live Server**, or open the file directly in your web browser.
 6. The Smart Calculator will appear on your screen.
 7. Start performing mathematical calculations.
-
+---
 🧪 Sample Test Cases
 
 The following test cases can be used to verify calculator functionality.
@@ -179,6 +180,7 @@ The following test cases can be used to verify calculator functionality.
 | 50% | 0.5 |
 | 10 ÷ 0 | Error |
 
+---
 📚 Learning Outcomes
 
 Through this project, I gained practical knowledge of:
@@ -197,6 +199,7 @@ Through this project, I gained practical knowledge of:
 
 This project helped me improve my problem-solving skills and understand how frontend technologies work together to build interactive web applications.
 
+---
 🔮 Future Enhancements
 
 The calculator can be improved further by adding the following features:
@@ -209,7 +212,7 @@ The calculator can be improved further by adding the following features:
 - Advanced mathematical operations.
 - Memory functions.
 - Improved accessibility features.
-
+---
 👩‍💻 Developer Information
 
 **Name:** Gopika
@@ -218,6 +221,7 @@ The calculator can be improved further by adding the following features:
 
 **Project:** Smart Calculator
 
+---
 ⭐ Conclusion
 
 The Smart Calculator project successfully demonstrates the use of HTML, CSS, and JavaScript to develop a functional and attractive web application.
