@@ -1,0 +1,134 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #090b1a, #19143a, #101d35);
+    padding: 20px;
+}
+
+.calculator {
+    width: 350px;
+    padding: 25px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    backdrop-filter: blur(15px);
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.heading h2 {
+    color: #ffffff;
+    font-size: 21px;
+    letter-spacing: 2px;
+}
+
+.heading p {
+    color: #a8a8c8;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+.display {
+    min-height: 110px;
+    background: #080d1c;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+#previous {
+    color: #888ba8;
+    font-size: 17px;
+    min-height: 25px;
+    overflow-wrap: anywhere;
+}
+
+#current {
+    color: #ffffff;
+    font-size: 35px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    height: 60px;
+    border: none;
+    border-radius: 14px;
+    font-size: 21px;
+    font-weight: 600;
+    color: white;
+    background: #252a42;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #41496a;
+    transform: translateY(-3px);
+}
+
+button:active {
+    transform: scale(0.94);
+}
+
+.special {
+    background: #3b315f;
+    color: #c5a7ff;
+}
+
+.operator {
+    background: #44316d;
+    color: #d4baff;
+}
+
+.equal {
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    grid-column: span 1;
+}
+
+.zero {
+    grid-column: span 2;
+}
+
+.footer {
+    text-align: center;
+    color: #8585a8;
+    font-size: 11px;
+    margin-top: 22px;
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        width: 100%;
+        padding: 18px;
+    }
+
+    button {
+        height: 55px;
+    }
+}
