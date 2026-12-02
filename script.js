@@ -1,4 +1,3 @@
-
 const currentDisplay = document.getElementById("current");
 const previousDisplay = document.getElementById("previous");
 
