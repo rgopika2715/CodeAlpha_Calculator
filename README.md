@@ -5,7 +5,7 @@
 
 The **Smart Calculator** is a modern, interactive, and user-friendly web application developed using HTML, CSS, and JavaScript.
 
-The calculator allows users to perform basic mathematical operations such as addition, subtraction, multiplication, and division. It also supports decimal calculations, percentage operations, keyboard inputs, and error handling.
+The calculator allows users to perform basic mathematical operations such as addition, subtraction, multiplication, and division. It also supports decimal calculations, percentage operations, keyboard inputs, and error handling..
 
 The application is designed with a modern dark-themed interface, gradient-colored buttons, and a responsive layout to provide a smooth user experience across different screen sizes.
 
